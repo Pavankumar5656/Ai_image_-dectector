@@ -1,0 +1,32 @@
+ # Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Dataset (large files)
+dataset/
+dataset.zip
+
+# Model files (optional, if large)
+model/
+model.zip
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Environment variables
+.env
